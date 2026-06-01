@@ -5,7 +5,7 @@ pipeline {
 
         stage('Welcome') {
             steps {
-                sh 'echo "Hello from Jenkins Pipeline"'
+                sh 'echo "Pipeline second run"'
             }
         }
 
